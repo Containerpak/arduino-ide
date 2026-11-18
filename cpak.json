@@ -4,7 +4,7 @@
   "name": "Arduino IDE",
   "description": "Develop and upload software for Arduino boards.",
   "version": "2.3.10",
-  "image": "ghcr.io/containerpak/arduino-ide@sha256:fcc800f0bb523f9dc1a075de0bf80d5b57c0cb63413a2e10a73859f5db5fe9c3",
+  "image": "ghcr.io/containerpak/arduino-ide@sha256:1aa2bcfa87a26c9c5e594409d1cc82830a983f6d474ee987ea8e375d889188e5",
   "binaries": [
     "/usr/bin/arduino-ide"
   ],
